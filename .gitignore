@@ -1,0 +1,18 @@
+/target
+
+# Added entries (1 items)
+bin/
+
+# Added entries (9 items)
+download/
+downloads/
+PLAN.md
+ANSWER*.md
+*.bak
+*.tmp
+tmp*
+src/tmp*
+*.exe
+
+# Ignore Sublime Text project files
+*.sublime-*

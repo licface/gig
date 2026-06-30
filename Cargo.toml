@@ -1,0 +1,26 @@
+[package]
+name = "gig-rs"
+version = "1.0.0"
+edition = "2021"
+authors = ["Hadi Cahyadi <cumulus13@gmail.com>"]
+description = "Advanced .gitignore manager"
+license = "MIT"
+
+[[bin]]
+name = "gig"
+path = "src/main.rs"
+
+[dependencies]
+clap = { version = "4", features = ["derive", "color"] }
+clap-version-flag = "1.0.7"
+colored = "2.1"
+minreq = { version = "=2.9.1", features = ["https"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+toml = "0.8"
+dirs = "5.0"
+chrono = { version = "0.4", features = ["clock"] }
+glob = "0.3"
+similar = "=2.4.0"
+indexmap = "=2.1.0"
+anyhow = "1.0"
